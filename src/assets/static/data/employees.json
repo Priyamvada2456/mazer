@@ -1,0 +1,43 @@
+
+[
+  {
+    "name": "Aarav Sharma",
+    "email": "aarav@company.com",
+    "id": "EMP001",
+    "department": "Engineering",
+    "designation": "Software Engineer",
+    "status": "Active"
+  },
+  {
+    "name": "Priya Mehta",
+    "email": "priya@company.com",
+    "id": "EMP002",
+    "department": "Human Resources",
+    "designation": "HR Manager",
+    "status": "Active"
+  },
+  {
+    "name": "Rahul Kapoor",
+    "email": "rahul@company.com",
+    "id": "EMP003",
+    "department": "Finance",
+    "designation": "Financial Analyst",
+    "status": "On Leave"
+  },
+  {
+    "name": "Sneha Iyer",
+    "email": "sneha@company.com",
+    "id": "EMP004",
+    "department": "Marketing",
+    "designation": "Marketing Executive",
+    "status": "Active"
+  },
+  {
+    "name": "Vikram Kumar",
+    "email": "vikram@company.com",
+    "id": "EMP005",
+    "department": "Operations",
+    "designation": "Operations Lead",
+    "status": "Inactive"
+  }
+]
